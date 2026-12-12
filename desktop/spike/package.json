@@ -1,0 +1,20 @@
+{
+  "name": "song-sections-spike",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Phase 0 spike: the Song Sections dialog in Electron, with native drag-out and copy to the clipboard.",
+  "main": "out/main.cjs",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs && electron ."
+  },
+  "devDependencies": {
+    "@patchbayhq/svelte": "^0.1.2",
+    "electron": "^45.0.0",
+    "esbuild": "0.28.0",
+    "esbuild-svelte": "^0.9.5",
+    "fft.js": "^4.0.4",
+    "meyda": "^5.6.3",
+    "svelte": "^5"
+  }
+}
